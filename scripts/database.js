@@ -16,7 +16,7 @@ const database = {
       id: 3,
       name: "Anna Bowton",
       email: "abowton2@wisc.edu",
-      spōrt: "Golf",
+      sport: "Golf",
     },
     {
       id: 4,
@@ -44,7 +44,7 @@ const database = {
     },
     {
       id: 8,
-      mane: "Tiffanie Tubby",
+      name: "Tiffanie Tubby",
       email: "ttubby7@intel.com",
       sport: "Basketball",
     },
@@ -84,7 +84,7 @@ const database = {
       id: 4,
       name: "Karine McKennan",
       celebrityId: 6,
-      wissh: "watching a landing on a super difficult vault!",
+      wish: "watching a landing on a super difficult vault!",
     },
     {
       id: 5,
